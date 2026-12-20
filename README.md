@@ -56,7 +56,14 @@ O acompanhamento da execução dos testes manuais, rastreabilidade de defeitos e
 | `AQDH-11` | `[SESSÃO]` Carrinho e ações do usuário anterior permanecem salvos no `localStorage` (`cart-contents`) após Logout | Bug / Alta | Bloqueado |
 | `AQDH-13` | `[CATÁLOGO]` `Reset App State` zera o carrinho, mas mantém os botões exibindo "Remove" (dessincronia de UI) | Bug / Média | Bloqueado |
 
-*(Insira aqui um print atualizado do seu Quadro no Jira)*
+### Evidências do Jira
+
+**Quadro (Sprint 1):**
+![Quadro Jira - Sprint 1](docs/sprint-1/jira-quadro.png)
+
+**Backlog / Lista de Tickets (12 itens):**
+![Backlog Jira - Sprint 1](docs/sprint-1/jira-backlog.png)
+
 
 ---
 
