@@ -64,6 +64,8 @@ O acompanhamento da execução dos testes manuais, rastreabilidade de defeitos e
 **Backlog / Lista de Tickets (12 itens):**
 ![Backlog Jira - Sprint 1](docs/sprint-1/jira-backlog.png)
 
+* [Relatório exportado do Jira (PDF)](docs/sprint-1/jira.pdf)
+
 
 ---
 
